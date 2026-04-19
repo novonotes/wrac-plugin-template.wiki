@@ -3,7 +3,12 @@
 This page tracks the compatibility of plugin formats across different DAWs and Operating Systems.
 
 ## 📢 Contribution Welcome!
-We are currently gathering compatibility data. If you see a **"?"** and have confirmed it works (or doesn't) in your environment, please help us by updating the table! 
+We are currently gathering compatibility data. If you have confirmed the status of a **"?"** item, please help us by:
+
+1.  **Editing this Wiki** directly to update the table.
+2.  For detailed bug reports or discussions, please open an issue.
+
+---
 ## macOS
 
 | DAW | Version | VST3 | AUv2 | CLAP | Comment |

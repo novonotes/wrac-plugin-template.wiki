@@ -3,10 +3,12 @@
 This page tracks the compatibility of plugin formats across different DAWs and Operating Systems.
 
 ## 📢 Contribution Welcome!
-We are currently gathering compatibility data. If you have confirmed the status of a **"?"** item, please help us by:
 
-1.  **Editing this Wiki** directly to update the table.
-2.  For detailed bug reports or discussions, please open an issue.
+We are gathering compatibility data! Since this Wiki is restricted to collaborators, please share your results in our community forum:
+
+👉 **[Join the Compatibility Report Discussion](https://github.com/novonotes/wrac-plugin-template/discussions/6)**
+
+Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator will update the table below based on your feedback. Thanks!
 
 ---
 ## macOS

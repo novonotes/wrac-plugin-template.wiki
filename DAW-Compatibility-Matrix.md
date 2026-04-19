@@ -2,7 +2,7 @@
 
 This page tracks the compatibility of plugin formats across different DAWs and Operating Systems.
 
-## 📢 Contribution Welcome!
+## Contribution Welcome!
 
 We are gathering compatibility data! Since this Wiki is restricted to collaborators, please share your results in our community forum:
 

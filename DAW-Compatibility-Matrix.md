@@ -4,17 +4,16 @@ This page tracks the compatibility of plugin formats across different DAWs and O
 
 ## 📢 Contribution Welcome!
 We are currently gathering compatibility data. If you see a **"?"** and have confirmed it works (or doesn't) in your environment, please help us by updating the table! 
-
 ## macOS
 
 | DAW | Version | VST3 | AUv2 | CLAP | Comment |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| Ableton Live | 12.3 | ✅ | ❌ | ? | |
+| Ableton Live | 12.3 | ✅ | ❌ | ➖ | |
 | Bitwig | ? | ? | ? | ? | |
-| Cubase | ? | ? | ? | ? | |
+| Cubase | ? | ? | ➖ | ➖ | |
 | FL Studio | ? | ? | ? | ? | |
-| Garage Band | ? | ? | ? | ? | |
-| Logic Pro | ? | ? | ? | ? | |
+| Garage Band | ? | ➖ | ? | ➖ |  |
+| Logic Pro | ? | ➖ | ? | ➖ | |
 | Reaper | ? | ? | ? | ? | |
 | Studio One | ? | ? | ? | ? | |
 
@@ -22,9 +21,9 @@ We are currently gathering compatibility data. If you see a **"?"** and have con
 
 | DAW | Version | VST3 | CLAP | Comment |
 | :--- | :--- | :---: | :---: | :--- |
-| Ableton Live | ? | ? | ? | |
+| Ableton Live | ? | ? | ➖ | |
 | Bitwig | ? | ? | ? | |
-| Cubase | ? | ? | ? | |
+| Cubase | ? | ? | ➖ | |
 | FL Studio | ? | ? | ? | |
 | Reaper | ? | ? | ? | |
 | Studio One | ? | ? | ? | |

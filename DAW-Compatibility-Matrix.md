@@ -36,7 +36,7 @@ We are currently gathering compatibility data. If you see a **"?"** and have con
 | Bitwig | ? | ? | ? | |
 
 ## Legend
-- ✅ : **Supported** / Confirmed working.
-- ❌ : **Not Supported** / Issues found.
-- ➖ : **N/A** (This DAW does not support this format by design).
-- **?** : **Untested** / Information needed.
+- ✅ : Confirmed working.
+- ❌ : Issues found.
+- ➖ : N/A (This DAW does not support this format by design).
+- **?** : Untested. Information needed.

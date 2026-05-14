@@ -32,15 +32,15 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Bitwig | ? | ? | ? | |
 | Cubase | ? | ? | ➖ | |
 | FL Studio | ? | ? | ? | |
-| Reaper | ? | ? | ? | |
+| Reaper | ? | ✅ | ? | |
 | Studio One | ? | ? | ? | |
 
 ## Linux
 
-| DAW | Version | VST3 | CLAP | Comment |
-| :--- | :--- | :---: | :---: | :--- |
-| Reaper | ? | ? | ? | |
-| Bitwig | ? | ? | ? | |
+| DAW | Version | CLAP | Comment |
+| :--- | :---: | :---: | :--- |
+| Reaper | ? | ? | |
+| Bitwig | ? | ? | |
 
 ## Legend
 - ✅ : Confirmed working.

@@ -20,7 +20,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Cubase | 13.0.4 | ✅ | ➖ | ➖ | |
 | FL Studio | ? | ? | ? | ? | |
 | Garage Band | ? | ➖ | ? | ➖ |  |
-| Logic Pro | ? | ➖ | ? | ➖ | |
+| Logic Pro | 12.2 | ➖ | ✅ | ➖ | |
 | Reaper | ? | ? | ? | ? | |
 | Studio One | ? | ? | ? | ? | |
 

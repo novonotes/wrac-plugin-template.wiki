@@ -33,7 +33,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Cubase | 15.0 | ✅ | ➖ | |
 | FL Studio | ? | ? | ? | |
 | Reaper | 7.30 | ✅ | ✅ | |
-| Studio One | ? | ? | ? | |
+| Studio One | 8.0.1 | ✅ | ✅ | |
 | LUNA | 2.0.3 | ❌ | ➖ | Cannot write automation |
 
 ## Linux

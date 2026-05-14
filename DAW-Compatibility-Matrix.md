@@ -18,7 +18,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Ableton Live | 12.4 | ✅ | ✅ | ➖ | |
 | Bitwig | 5.2.7 | ✅ | ➖ | ✅ | Needs confirmation on Bitwig 6 |
 | Cubase | 13.0.4 | ✅ | ➖ | ➖ | |
-| FL Studio | ? | ? | ? | ? | |
+| FL Studio | 25.2.5 | ✅ | ✅ | ✅ | |
 | Garage Band | 10.4.14 | ➖ | ✅ | ➖ |  |
 | Logic Pro | 12.2 | ➖ | ✅ | ➖ | |
 | Reaper | 7.15 | ✅ | ✅ | ✅ | |

@@ -32,8 +32,9 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Bitwig | ? | ? | ? | |
 | Cubase | ? | ? | ➖ | |
 | FL Studio | ? | ? | ? | |
-| Reaper | ? | ✅ | ? | |
+| Reaper | 7.30 | ✅ | ✅ | |
 | Studio One | ? | ? | ? | |
+| LUNA | 2.0.3 | ❌ | ➖ | Cannot write automation |
 
 ## Linux
 

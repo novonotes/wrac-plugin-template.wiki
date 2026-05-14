@@ -16,7 +16,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | DAW | Version | VST3 | AUv2 | CLAP | Comment |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | Ableton Live | 12.4 | ✅ | ✅ | ➖ | |
-| Bitwig | ? | ? | ? | ? | |
+| Bitwig | 5.2.7 | ✅ | ➖ | ✅ | |
 | Cubase | 13.0.4 | ✅ | ➖ | ➖ | |
 | FL Studio | ? | ? | ? | ? | |
 | Garage Band | ? | ➖ | ? | ➖ |  |

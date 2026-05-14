@@ -22,7 +22,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Garage Band | ? | ➖ | ? | ➖ |  |
 | Logic Pro | 12.2 | ➖ | ✅ | ➖ | |
 | Reaper | ? | ? | ? | ? | |
-| Studio One | ? | ? | ? | ? | |
+| Studio One | 8.0.2 | ✅ | ✅ | ✅ | |
 
 ## Windows
 

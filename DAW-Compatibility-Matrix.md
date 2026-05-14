@@ -19,7 +19,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Bitwig | 5.2.7 | ✅ | ➖ | ✅ | Needs confirmation on Bitwig 6 |
 | Cubase | 13.0.4 | ✅ | ➖ | ➖ | |
 | FL Studio | ? | ? | ? | ? | |
-| Garage Band | ? | ➖ | ? | ➖ |  |
+| Garage Band | 10.4.14 | ➖ | ✅ | ➖ |  |
 | Logic Pro | 12.2 | ➖ | ✅ | ➖ | |
 | Reaper | 7.15 | ✅ | ✅ | ✅ | |
 | Studio One | 8.0.2 | ✅ | ✅ | ✅ | |

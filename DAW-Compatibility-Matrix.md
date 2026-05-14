@@ -22,7 +22,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Garage Band | 10.4.14 | ➖ | ✅ | ➖ |  |
 | Logic Pro | 12.2 | ➖ | ✅ | ➖ | |
 | Reaper | 7.15 | ✅ | ✅ | ✅ | |
-| Studio One | 8.0.2 | ❌ | ✅ | ❌ | The Generic Editor does not show any knobs.|
+| Studio One | 8.0.2 | ❌ | ✅ | ❌ | No knobs on generic editors|
 
 ## Windows
 

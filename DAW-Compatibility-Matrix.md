@@ -38,10 +38,10 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 
 ## Linux
 
-| DAW | Version | CLAP | Comment |
-| :--- | :---: | :---: | :--- |
-| Reaper | ? | ? | |
-| Bitwig | ? | ? | |
+| DAW | Version | VST3 | CLAP | Comment |
+| :--- | :---: | :---: | :--- | :--- |
+| Reaper | ? | ? | ? |  |
+| Bitwig | ? | ? | ? |  |
 
 ## Legend
 - ✅ : Confirmed working.

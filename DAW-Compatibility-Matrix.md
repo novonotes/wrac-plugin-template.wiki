@@ -30,7 +30,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | :--- | :--- | :---: | :---: | :--- |
 | Ableton Live | ? | ? | ➖ | |
 | Bitwig | ? | ? | ? | |
-| Cubase | ? | ? | ➖ | |
+| Cubase | 15.0 | ✅ | ➖ | |
 | FL Studio | ? | ? | ? | |
 | Reaper | 7.30 | ✅ | ✅ | |
 | Studio One | ? | ? | ? | |

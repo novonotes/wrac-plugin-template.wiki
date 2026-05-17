@@ -23,7 +23,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Logic Pro | 12.2 | ➖ | ✅ | ➖ | |
 | Reaper | 7.15 | ✅ | ✅ | ✅ | |
 | Studio One | 8.0.2 | ✅ | ✅ | ✅ | |
-| LUNA | 2.0.3 | ❌ | ✅ | ➖ | issue#45 |
+| LUNA | 2.0.3 | ❌ | ✅ | ➖ | [Cannot Write Automation](https://github.com/novonotes/wrac-plugin-template/issues/45) |
 ## Windows
 
 | DAW | Version | VST3 | CLAP | Comment |
@@ -34,7 +34,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | FL Studio | 25.2.5 | ✅ | ✅ | |
 | Reaper | 7.30 | ✅ | ✅ | |
 | Studio One | 8.0.1 | ✅ | ✅ |  |
-| LUNA | 2.0.3 | ❌ | ➖ | issue#45 |
+| LUNA | 2.0.3 | ❌ | ➖ | [Cannot Write Automation](https://github.com/novonotes/wrac-plugin-template/issues/45) |
 
 ## Linux
 

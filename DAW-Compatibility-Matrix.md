@@ -24,6 +24,8 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Reaper | 7.15 | ✅ | ✅ | ✅ | |
 | Studio One | 8.0.2 | ✅ | ✅ | ✅ | |
 | LUNA | 2.0.3 | ✅ | ✅ | ➖ |  |
+| Audacity | 3.7.7 | ✅ | ✅ | ➖ |  |
+
 ## Windows
 
 | DAW | Version | VST3 | CLAP | Comment |
@@ -35,6 +37,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Reaper | 7.30 | ✅ | ✅ | |
 | Studio One | 8.0.1 | ✅ | ✅ |  |
 | LUNA | 2.0.3 | ✅ | ➖ |  |
+| Audacity | 3.7.7 | ✅ | ➖ |  |
 
 ## Linux
 

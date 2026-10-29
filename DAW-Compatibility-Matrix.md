@@ -1,5 +1,6 @@
 This page tracks the compatibility of plugin formats across different DAWs and Operating Systems.
 
+## macOS
 
 | DAW | Version | WRAC Gain | VST3 | AUv2 | CLAP | AAX | Comment |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |

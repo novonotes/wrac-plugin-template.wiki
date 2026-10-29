@@ -19,7 +19,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | FL Studio | 25.2.5 | 0.1.0 | ✅ | ✅ | ✅ | ➖ | |
 | Garage Band | 10.4.8 | 0.2.0 | ➖ | ✅ | ➖ | ➖ | |
 | Logic Pro | 12.2 | 0.1.0 | ➖ | ✅ | ➖ | ➖ | |
-| Reaper | 6.46 | 0.2.0 | ✅ | ✅ | ✅ | ➖ | CLAP: 0.1.0 |
+| Reaper | 6.46 | 0.2.0 | ✅ | ✅ | ✅ | ➖ | |
 | Studio One | 8.0.2 | 0.1.0 | ✅ | ✅ | ✅ | ➖ | |
 | LUNA | 2.0.3 | 0.1.0 | ✅ | ✅ | ➖ | ➖ | |
 | Audacity | 3.7.7 | 0.1.0 | ✅ | ✅ | ➖ | ➖ | |
@@ -33,9 +33,9 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Bitwig | 6.1.3 | 0.2.0 | ✅ | ✅ | ➖ | |
 | Cakewalk Sonar | 2026.10 | 0.2.0 | ✅ | ➖ | ➖ | |
 | Cubase | 15.0 | 0.1.0 | ✅ | ➖ | ➖ | |
-| FL Studio | 26.1.7 | 0.2.0 | ✅ | ✅ | ➖ | CLAP: 0.1.0 |
+| FL Studio | 26.1.7 | 0.2.0 | ✅ | ✅ | ➖ | |
 | Reaper | 7.82 | 0.2.0 | ✅ | ✅ | ➖ | |
-| Fender Studio Pro | 8.1.2 | 0.2.0 | ✅ | ✅ | ➖ | CLAP: 0.1.0 |
+| Fender Studio Pro | 8.1.2 | 0.2.0 | ✅ | ✅ | ➖ | |
 | LUNA | 2.0.3 | 0.1.0 | ✅ | ➖ | ➖ | |
 | Audacity | 4.0 | 0.2.0 | ✅ | ➖ | ➖ | |
 | ProTools Developer | ? | ? | ➖ | ➖ | ? | |
@@ -48,7 +48,7 @@ Just a quick comment like *"Works on Logic Pro 10.7"* is enough. A collaborator 
 | Bitwig | ? | ? | ? | ? | ➖ | |
 
 ## Legend
-- **WRAC Gain** : The version of the template's example plugin last confirmed on that DAW version. Formats confirmed on an older version are noted in Comment.
+- **WRAC Gain** : The version of the template's example plugin last confirmed on that DAW version.
 - ✅ : Confirmed working.
 - ❌ : Issues found.
 - ➖ : N/A (This DAW does not support this format by design).
